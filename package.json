@@ -1,0 +1,38 @@
+{
+  "name": "xhs-topic-radar",
+  "version": "1.0.2",
+  "description": "小红书选题雷达怎么做？面向小红书内容负责人的爆款选题雷达 Skill。覆盖小红书运营中的爆款选题、选题方法、选题库、内容配比、热点选题、选题排期等高频问题；英文检索 Xiaohongshu / rednote / xhs；",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "xhs-topic-radar",
+    "plugin_name": "小红书爆款选题雷达",
+    "skill_id": "xhs-topic-radar",
+    "skill_name": "小红书爆款选题雷达",
+    "task_label": "选题雷达"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "小红书",
+    "小红书运营",
+    "种草",
+    "笔记",
+    "私域运营",
+    "xiaohongshu",
+    "rednote",
+    "xhs",
+    "爆款选题",
+    "选题库",
+    "内容配比",
+    "选题排期",
+    "热点选题"
+  ]
+}
